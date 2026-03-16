@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Saloni Gahlaut | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Saloni</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li> <a href="education.html">Education</a></li>
+      <li><a href="certification.html">Certifications</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Hello, I'm <span>Saloni</span></h1>
+    <p>Mechanical Engineer | Web Developer | NCC Cadet</p>
+  </header>
+
+  <section id="about" data-aos="fade-up">
+    <h2>About Me</h2>
+    <p >I’m a B.Tech (Hons.) Mechanical Engineering student at IIT Kharagpur with a passion for web development, design, and data. I build responsive websites using HTML, CSS, and JavaScript, and love bringing ideas to life through code.</p>
+  </section>
+
+  <section id="projects" data-aos="fade-up" data-aos-delay="100">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Responsive Restaurant Website</h3>
+      <p>Built using HTML, CSS, and JavaScript. Fully responsive design with clean UI.</p>
+      <a href="https://github.com/SaloniG2307/creative-web" target="_blank">View Code</a>
+    </div>
+    <div class="project">
+      <h3>UI Designs with Figma</h3>
+      <p>Created modern UI mockups using Figma for personal and academic use.</p>
+      <a href="https://github.com/SaloniG2307/ui-designs.git" target="_blank">View Designs</a>
+    </div>
+    <div class="project">
+      <h3>Rain-Sensing Auto Window</h3>
+      <h4>Under Prof. Vikranth Racherla , IIT KHARAGPUR</h4>
+      <p>DIY project that closes windows when rain is detected using sensors and servo motors.</p>
+      <p>Used Components like rain sensor , servo motors  for control logic.</p>
+      <p>Programmed control logic using Arduino UNO, optimizing sensor-actuator coordination.</p>
+      <p>Enhanced hardware interfacing and embedded system design skills through practical DIY implementation.</p>
+    </div>
+    <div class = "project">
+      <h3>HoverCraft</h3>
+      <h4> Under Prof. Atul Jain</h4>
+      <p>Designed a functional hovercraft prototype using AutoCAD for precise 2D/3D modeling of mechanical components.</p>
+      <p>Integrated Arduino-based microcontroller to control propulsion and steering using motors, sensors, and fan modules.</p>
+      <p>Enhanced skills in mechanical design, embedded systems, and mechatronics integration.</p>
+      <P>Implemented real-time control logic for smooth navigation over various surfaces (land/water).</P>
+    </div>
+  </section>
+
+  <section id="skills" data-aos="fade-up" data-aos-delay="200">
+    <h2>Skills & Tools</h2>
+    <ul class="skills">
+      <li>C / C++</li>
+      <li>Python</li>
+      <li>HTML / CSS / JavaScript</li>
+      <li>React.js</li>
+      <li>Tailwind / Bootstrap</li>
+      <li>MySQL</li>
+      <li>AutoCAD / Figma / Canva</li>
+      <li>ML / LLM / NLP</li>
+    </ul>
+  </section>
+
+  
+
+  <section id="contact" data-aos="fade-up" data-aos-delay="400">
+    <h2>Contact Me</h2>
+    <form name="contact" method="POST" data-netlify="true">
+      <input type="hidden" name="form-name" value="contact" />
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Saloni | IIT Kharagpur</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
